@@ -1,0 +1,45 @@
+{
+  "name": "pnl-statement-calc",
+  "version": "1.0.0",
+  "description": "Zero-dependency Profit & Loss (P&L) income statement calculator: gross profit, EBITDA, operating income, net margin, and CSV export.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "pnl",
+    "profit-and-loss",
+    "income-statement",
+    "accounting",
+    "finance",
+    "ebitda",
+    "margin-calculator"
+  ],
+  "author": "Jeremy Adams <jeremy@theseoagent.ai>",
+  "license": "MIT",
+  "homepage": "https://profitandlossstatementtemplate.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremy665/pnl-statement-calc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/pnl-statement-calc/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
